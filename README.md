@@ -55,5 +55,6 @@ Setiap folder mingguan berisi satu aplikasi Flutter langsung di root folder
 | 9 | [AI-Assisted Development / Vibe Coding](09-week-9-ai-assisted-development/README.md) |
 | 10 | [Integrasi Fitur AI](10-week-10-ai-feature-integration/README.md) |
 | 11 | [Optimasi Performa](11-week-11-performance-optimization/README.md) |
+| 12 | [Pengujian dan Jaminan Kualitas](12-week-12-testing-quality-assurance/README.md) |
 
 Setiap folder mingguan berisi laporan, kode Flutter, pengujian, dan screenshot hasil praktikum. Petunjuk menjalankan proyek tersedia pada README masing-masing minggu.
