@@ -18,17 +18,18 @@ pipeline CI/CD di GitHub Actions.
 | Item | Nilai |
 |---|---|
 | Workflow | `Flutter CI` (`.github/workflows/flutter-ci.yml`) |
-| Run | **#1 — completed successfully** (7m 35s) |
-| Commit | `fac473a` |
-| URL run | https://github.com/raditya12/244107020204-mobile-course/actions/runs/48011022506 |
-| Job 1 | **Format, analyze, test** — sukses, 1m 35s |
-| Job 2 | **Build APK & AAB** — sukses, 5m 52s |
+| Run #1 | **completed successfully** (7m 35s), commit `fac473a` |
+| Run #2 | **completed successfully** (6m 30s), commit `1f06a2c` — setelah migrasi `setup-java@v5` |
+| URL run #2 | https://github.com/raditya12/244107020204-mobile-course/actions/runs/48012449557 |
+| Job 1 | **Format, analyze, test** — sukses (1m 21s pada run #2) |
+| Job 2 | **Build APK & AAB** — sukses (5m 4s pada run #2) |
 | Artefak 1 | **`android-builds`** — 80,7 MB (APK + AAB), retensi 7 hari |
 | Artefak 2 | **`coverage-report`** — 2,63 KB (`lcov.info`) |
 | Workflow matrix `ci` | juga sukses (5 project, termasuk Week 13) |
 
-Bukti visual: [`screenshots/00-actions-run-sukses.png`](screenshots/00-actions-run-sukses.png)
-dan [`screenshots/01-artefak-apk-aab.png`](screenshots/01-artefak-apk-aab.png).
+Bukti visual: [`screenshots/00-actions-run-sukses.png`](screenshots/00-actions-run-sukses.png),
+[`screenshots/01-artefak-apk-aab.png`](screenshots/01-artefak-apk-aab.png), dan
+[`screenshots/02-actions-run-terbaru.png`](screenshots/02-actions-run-terbaru.png).
 
 ## Pipeline yang dibuat
 
@@ -112,7 +113,8 @@ menghubungkan source, log pipeline, dan artefak.
 
 Run #1 memberi dua anotasi deprecation:
 
-1. `actions/setup-java@v4` deprecated → dimigrasikan ke **v5**.
+1. `actions/setup-java@v4` deprecated → dimigrasikan ke **v5**, dan run #2
+   membuktikan pipeline tetap sukses tanpa anotasi tersebut.
 2. `actions/checkout@v4` dan `actions/upload-artifact@v4` menargetkan Node 20
    (dipaksa jalan di Node 24) → masih berfungsi; dicatat sebagai risiko
    pemeliharaan untuk pembaruan berikutnya.
@@ -131,7 +133,8 @@ Run #1 memberi dua anotasi deprecation:
 │   └── ai-log.md
 └── screenshots/
     ├── 00-actions-run-sukses.png
-    └── 01-artefak-apk-aab.png
+    ├── 01-artefak-apk-aab.png
+    └── 02-actions-run-terbaru.png
 ```
 
 Workflow yang benar-benar dijalankan GitHub ada di
